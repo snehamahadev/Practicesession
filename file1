@@ -1,0 +1,29 @@
+this is for practicising for devops 
++++++++
+just 
+WHERE 
+IS THE 
+WHERE  it is very important:
+MISSION
+devops basics involve a culture of collaboration and automation that combines "Development" (Dev) and "Operations" (Ops) to deliver software faster and more reliably. Key principles include continuous integration, continuous delivery, automation of processes like testing and deployment, and monitoring to ensure quality and quickly identify issues. This approach breaks down traditional silos between teams, fostering communication to streamline the entire software development lifecycle.
+This video explains the fundamentals of devops, including automation and CI/CD:
+Related video thumbnail
+58s
+
+
+Simplilearn
+YouTube • 12 Mar 2025
+Core principles and goals
+Collaboration and communication: Fosters a culture where development and operations teams work together throughout the software lifecycle, rather than in isolation.
+Automation: Automates repetitive tasks to reduce manual errors and speed up processes like building, testing, and deploying software.
+Continous integration and delivery (CI/CD): Implements a pipeline to frequently integrate code changes, automatically test them, and deploy them to production environments.
+Monitoring: Continously monitors applications in production to quickly detect and resolve issues.
+Faster delivery: Aims to increase the speed and frequency of software releases.
+Key practices
+Continous Integration (CI): Developers merge code changes into a central repository, and automated builds and tests are run to detect integration issues early.
+Continous Delivery (CD): An extension of CI where code changes that pass automated tests are automatically prepared for a release to production.
+Infrastructure as Code (IaC): Managing and provisioning infrastructure through machine-readable definition files, allowing it to be treated like code.
+Monitoring and logging: Implementing systems to collect and analyze data about the application's performance and health in real-time.
+Feedback loops: Creating processes to quickly gather feedback on new releases, which informs future development.:
+devops Tutorial - GeeksforGeeks
+devops is a combination of two words: "deveploment" and "Operations." It's a modern approach where software developers and
